@@ -1,6 +1,17 @@
 ## Upcoming Shows
 
-This will show a list of all upcoming shows, filterable by month.
+This will display a list of all upcoming shows, filterable by month.
 
     [all_upcoming_shows]
 
+## This Week
+
+This will display a lit of show happening this week.
+
+    [this_week]
+
+## Next Six Weeks
+
+This will display a list of show coming up in the next six weeks
+ 
+    [next_six_weeks]
