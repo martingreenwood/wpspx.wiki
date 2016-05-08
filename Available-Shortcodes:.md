@@ -15,3 +15,9 @@ This will display a lit of show happening this week.
 This will display a list of show coming up in the next six weeks
  
     [next_six_weeks]
+
+## Next Show
+
+This will display the next available show that a user can book.
+
+    [next_show]
