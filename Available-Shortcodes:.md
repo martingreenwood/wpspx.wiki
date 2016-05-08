@@ -28,3 +28,9 @@ This will display the users account
 
     [my_account]
 
+## Matinees
+
+This will display a list of matinees
+
+    [manitees]
+
