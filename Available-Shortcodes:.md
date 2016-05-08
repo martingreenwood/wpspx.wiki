@@ -21,3 +21,10 @@ This will display a list of show coming up in the next six weeks
 This will display the next available show that a user can book.
 
     [next_show]
+
+## My Account
+
+This will display the users account
+
+    [my_account]
+
